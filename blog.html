@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thoughts - Todor Todorov</title>
+    <meta name="description" content="Thoughts on game development, art direction, and the industry - by Todor Todorov.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav scrolled" id="nav">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo"><img src="images/logo-mono.png" alt="TT" class="nav-logo-img"></a>
+            <div class="nav-links">
+                <a href="index.html#about">About</a>
+                <a href="index.html#games">Games</a>
+                <a href="index.html#career">Career</a>
+                <a href="blog.html">Thoughts</a>
+                <a href="index.html#contact">Contact</a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Blog Listing -->
+    <section class="section" style="padding-top: 120px;">
+        <div class="container">
+            <h1 class="section-title">Thoughts</h1>
+
+            <div class="blog-list">
+                <article class="blog-card">
+                    <div class="blog-card-meta">
+                        <span class="blog-date">December 9, 2026</span>
+                        <span class="blog-tag">Opinion</span>
+                    </div>
+                    <h2 class="blog-card-title">
+                        <a href="blog/the-rise-of-retro.html">The $4 Billion Rewind: Why We're All Playing Like It's 1989</a>
+                    </h2>
+                    <p class="blog-card-excerpt">The retro gaming market just crossed $4 billion. As someone who makes games for a living and collects Master System cartridges for fun, I have thoughts on why we're all looking backward to move forward.</p>
+                    <a href="blog/the-rise-of-retro.html" class="blog-read-more">Read more &rarr;</a>
+                </article>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Todor Todorov. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile nav toggle
+        const navToggle = document.getElementById('nav-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        navToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => navLinks.classList.remove('open'));
+        });
+    </script>
+</body>
+</html>
