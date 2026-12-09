@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todor Todorov - Portfolio</title>
+    <meta name="description" content="Todor Todorov - Co-Founder & Creative Director at Kyodai (SOEDESCO). Game developer, art director, and studio leader with shipped titles on PlayStation, Xbox, Switch and PC.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo"><img src="images/logo-mono.png" alt="TT" class="nav-logo-img"></a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#games">Games</a>
+                <a href="#career">Career</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-label">Game Developer &middot; Art Director &middot; Studio Leader</p>
+                <h1>Todor Todorov</h1>
+                <p class="hero-subtitle">Co-Founder & Creative Director at <strong>Kyodai</strong>, a <strong>SOEDESCO</strong> studio. Shipping games on PlayStation, Xbox, Nintendo Switch and PC.</p>
+                <div class="hero-cta">
+                    <a href="#games" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/profile.jpg" alt="Todor Todorov" loading="eager">
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title">About</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>I co-founded Kyodai in Sofia, Bulgaria in 2015, grew it from a small independent studio to a multi-platform development team, and led it through acquisition by SOEDESCO in 2023 - after six years of partnership.</p>
+                    <p>Before games, I spent nearly a decade as an architect and interior designer, winning "Building of the Year 2012" in Bulgaria. I made the leap to game development at Ubisoft Sofia, where I worked as a 3D Environmental Artist on Assassin's Creed IV: Black Flag and Assassin's Creed Rogue.</p>
+                    <p>At Kyodai, I wear two hats - Studio Director (operations, team, partnerships) and Creative Director (art direction, game design, creative vision). My creative approach combines architectural spatial thinking, artistic direction and deep fluency in Unreal Engine 4 and 5.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <span class="stat-number">12+</span>
+                        <span class="stat-label">Years in Games</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">5</span>
+                        <span class="stat-label">Shipped Titles</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">6</span>
+                        <span class="stat-label">Platforms</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">1</span>
+                        <span class="stat-label">Studio Acquired</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Games -->
+    <section class="section section-dark" id="games">
+        <div class="container">
+            <h2 class="section-title">Shipped Games</h2>
+
+            <!-- Truck Driver: The Dutch Connection -->
+            <div class="game-card">
+                <div class="game-media">
+                    <div class="game-trailer">
+                        <img src="images/dutch-connection-keyart.png" alt="Truck Driver: The Dutch Connection" class="game-poster" id="poster-dutch">
+                        <button class="play-btn" data-video="Y645LKujDos" data-poster="poster-dutch" aria-label="Play trailer">
+                            <svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55C3.97 2.33 2.27 4.81 1.48 7.74.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#e22"/><path d="M45 24L27 14v20" fill="#fff"/></svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="game-info">
+                    <h3><a href="https://www.soedesco.com/games/truck-driver-the-dutch-connection" target="_blank" rel="noopener">Truck Driver: The Dutch Connection</a></h3>
+                    <p class="game-role">Creative / Art Director</p>
+                    <p class="game-desc">The newest entry in the Truck Driver series, set in a reimagined Netherlands in 2027. Built in Unreal Engine 5 with ray tracing, featuring an open world inspired by Dutch landscapes, dynamic weather, and a narrative-driven trucking experience.</p>
+                    <div class="game-platforms">
+                        <span class="platform">PS5</span>
+                        <span class="platform">Xbox Series X|S</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Truck Driver: The American Dream -->
+            <div class="game-card game-card-reverse">
+                <div class="game-media">
+                    <div class="game-trailer">
+                        <img src="images/american-dream-keyart.jpg" alt="Truck Driver: The American Dream" class="game-poster" id="poster-american">
+                        <button class="play-btn" data-video="_6YBTNYEFIU" data-poster="poster-american" aria-label="Play trailer">
+                            <svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55C3.97 2.33 2.27 4.81 1.48 7.74.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#e22"/><path d="M45 24L27 14v20" fill="#fff"/></svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="game-info">
+                    <h3><a href="https://www.soedesco.com/games/truck-driver-the-american-dream" target="_blank" rel="noopener">Truck Driver: The American Dream</a></h3>
+                    <p class="game-role">Creative / Art Director</p>
+                    <p class="game-desc">A story-driven trucking experience following Nathan as he continues his late father's legacy. Built in Unreal Engine 5 with ray tracing, dynamic weather, day-night cycles, and DualSense haptic feedback on PS5.</p>
+                    <div class="game-platforms">
+                        <span class="platform">PS5</span>
+                        <span class="platform">Xbox Series X|S</span>
+                        <span class="platform">PC</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ELEA -->
+            <div class="game-card">
+                <div class="game-media">
+                    <div class="game-trailer">
+                        <img src="images/elea-keyart.jpg" alt="ELEA" class="game-poster" id="poster-elea">
+                        <button class="play-btn" data-video="tfNalaUzAqg" data-poster="poster-elea" aria-label="Play trailer">
+                            <svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55C3.97 2.33 2.27 4.81 1.48 7.74.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#e22"/><path d="M45 24L27 14v20" fill="#fff"/></svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="game-info">
+                    <h3><a href="https://www.soedesco.com/games/elea" target="_blank" rel="noopener">ELEA</a></h3>
+                    <p class="game-role">Creative / Art Director</p>
+                    <p class="game-desc">A surreal sci-fi adventure set in 2073. Kyodai's first game, built in Unreal Engine 4. Nominated for Best Audio at CEEGA 2018 and the Game Audio Awards.</p>
+                    <div class="game-platforms">
+                        <span class="platform">PS4</span>
+                        <span class="platform">PS5</span>
+                        <span class="platform">Xbox One</span>
+                        <span class="platform">Xbox Series X|S</span>
+                        <span class="platform">Switch</span>
+                        <span class="platform">PC</span>
+                    </div>
+                    <div class="game-awards">
+                        <span class="award">CEEGA Best Audio 2018 - Nominee</span>
+                        <span class="award">Game Audio Awards 2018 - Nominee</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Console Ports -->
+            <div class="ports-section">
+                <h3>Console Ports</h3>
+                <p>Full console porting across PlayStation, Xbox and Nintendo Switch:</p>
+                <div class="ports-grid">
+                    <div class="port-card">
+                        <div class="port-card-inner">
+                            <div class="port-trailer-thumb" data-video="gbXKNG7f0Lc">
+                                <img src="https://img.youtube.com/vi/gbXKNG7f0Lc/mqdefault.jpg" alt="Albatroz trailer" loading="lazy">
+                                <svg class="port-play" viewBox="0 0 68 48" width="40" height="28"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55C3.97 2.33 2.27 4.81 1.48 7.74.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#e22"/><path d="M45 24L27 14v20" fill="#fff"/></svg>
+                            </div>
+                            <div>
+                                <h4><a href="https://www.soedesco.com/games/albatroz" target="_blank" rel="noopener">Albatroz</a></h4>
+                                <p>PS5 &middot; Xbox Series X|S</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="port-card">
+                        <div class="port-card-inner">
+                            <div class="port-trailer-thumb" data-video="FiMwx7pYzFw">
+                                <img src="https://img.youtube.com/vi/FiMwx7pYzFw/mqdefault.jpg" alt="Desolatium trailer" loading="lazy">
+                                <svg class="port-play" viewBox="0 0 68 48" width="40" height="28"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55C3.97 2.33 2.27 4.81 1.48 7.74.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#e22"/><path d="M45 24L27 14v20" fill="#fff"/></svg>
+                            </div>
+                            <div>
+                                <h4><a href="https://www.soedesco.com/games/desolatium" target="_blank" rel="noopener">Desolatium</a></h4>
+                                <p>PS4 &middot; PS5 &middot; Xbox One &middot; Xbox Series X|S &middot; Switch</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AAA Work -->
+            <div class="aaa-section">
+                <h3>AAA</h3>
+                <p>3D Environmental Artist at <strong>Ubisoft Sofia</strong></p>
+                <div class="ports-grid">
+                    <div class="port-card">
+                        <div class="port-card-inner">
+                            <a href="https://www.ubisoft.com/en-ca/game/assassins-creed/iv-black-flag" target="_blank" rel="noopener" class="port-thumb-link">
+                                <img src="images/ac-black-flag.png" alt="Assassin's Creed IV: Black Flag" loading="lazy">
+                            </a>
+                            <div>
+                                <h4><a href="https://www.ubisoft.com/en-ca/game/assassins-creed/iv-black-flag" target="_blank" rel="noopener">Assassin's Creed IV: Black Flag</a></h4>
+                                <p>Environment art &middot; Also credited on Resynced<br><a href="https://www.behance.net/gallery/12559837/Assassins-Creed-IV-Black-Flag-Tolum-Temple" target="_blank" rel="noopener">Behance &rarr;</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="port-card">
+                        <div class="port-card-inner">
+                            <a href="https://www.ubisoft.com/en-us/game/assassins-creed/rogue-remastered" target="_blank" rel="noopener" class="port-thumb-link">
+                                <img src="images/ac-rogue.png" alt="Assassin's Creed Rogue" loading="lazy">
+                            </a>
+                            <div>
+                                <h4><a href="https://www.ubisoft.com/en-us/game/assassins-creed/rogue-remastered" target="_blank" rel="noopener">Assassin's Creed Rogue</a></h4>
+                                <p>Environment art &middot; Also credited on Remastered</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career -->
+    <section class="section" id="career">
+        <div class="container">
+            <h2 class="section-title">Career</h2>
+            <div class="timeline">
+                <div class="timeline-item timeline-current">
+                    <div class="timeline-date">2023 - Present</div>
+                    <div class="timeline-content">
+                        <h3>Creative Director & Studio Director</h3>
+                        <p class="timeline-company">Kyodai (SOEDESCO)</p>
+                        <p>Leading creative vision and studio operations post-acquisition. Currently working on an unannounced project.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2015 - 2023</div>
+                    <div class="timeline-content">
+                        <h3>Co-Founder & CEO</h3>
+                        <p class="timeline-company">Kyodai</p>
+                        <p>Co-founded the studio, built the team, shipped ELEA and Truck Driver: The American Dream, and led the partnership with SOEDESCO from 2017 through full acquisition in September 2023.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2012 - 2014</div>
+                    <div class="timeline-content">
+                        <h3>3D Environmental Artist</h3>
+                        <p class="timeline-company">Ubisoft Sofia</p>
+                        <p>Created environments for Assassin's Creed IV: Black Flag and Assassin's Creed Rogue. Entry point into the game industry.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2004 - 2012</div>
+                    <div class="timeline-content">
+                        <h3>Architect</h3>
+                        <p class="timeline-company">Sofia, Bulgaria</p>
+                        <p>Nearly a decade in architecture and interior design. Won "Building of the Year 2012" in Bulgaria. This background in spatial design laid the foundation for the transition to game development.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-dark" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-text">Always open to connecting with fellow developers, publishers and creative leaders in the industry.</p>
+            <div class="contact-links">
+                <a href="https://www.linkedin.com/in/tosith/" target="_blank" rel="noopener" class="contact-link">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    LinkedIn
+                </a>
+                <a href="https://www.behance.net/gallery/12559837/Assassins-Creed-IV-Black-Flag-Tolum-Temple" target="_blank" rel="noopener" class="contact-link">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M6.938 4.503c.702 0 1.34.06 1.92.188.577.13 1.07.33 1.485.609.41.28.733.65.96 1.12.225.47.34 1.05.34 1.73 0 .74-.17 1.36-.507 1.86-.338.5-.837.9-1.502 1.22.906.26 1.576.72 2.022 1.37.448.66.665 1.45.665 2.36 0 .75-.13 1.39-.41 1.93-.28.55-.67 1-1.16 1.35-.48.348-1.05.6-1.67.767-.63.165-1.27.25-1.95.25H0V4.51h6.938v-.007zM6.545 10.16c.625 0 1.14-.145 1.545-.44.405-.294.6-.75.6-1.37 0-.344-.07-.625-.18-.848-.12-.22-.29-.39-.5-.512-.21-.124-.45-.21-.72-.257-.27-.047-.56-.07-.86-.07H3.72v3.5h2.826zm.185 5.98c.34 0 .655-.03.95-.105.29-.07.55-.19.77-.35.22-.16.39-.38.51-.65.12-.27.18-.6.18-1.01 0-.81-.22-1.4-.66-1.76-.44-.36-1.02-.54-1.74-.54H3.72v4.42h3.01zM15.35 15.17c.44.428.98.65 1.64.65.475 0 .9-.12 1.26-.37.36-.25.59-.52.69-.82h2.28c-.37 1.12-.93 1.95-1.66 2.46-.74.51-1.63.78-2.66.78-.72 0-1.37-.12-1.95-.37-.59-.25-1.09-.6-1.49-1.06-.42-.46-.73-1.01-.95-1.64-.23-.63-.34-1.33-.34-2.09 0-.73.12-1.41.35-2.04.23-.63.55-1.18.98-1.65.42-.47.93-.84 1.52-1.11.59-.27 1.25-.41 1.98-.41.84 0 1.56.17 2.15.51.6.34 1.08.79 1.45 1.35.37.56.63 1.19.78 1.89.15.71.2 1.46.14 2.25h-6.78c.04.91.3 1.59.74 2.03zm2.88-4.73c-.36-.37-.87-.56-1.52-.56-.42 0-.77.07-1.07.22-.29.14-.53.33-.71.55-.18.22-.31.46-.38.72-.08.26-.12.5-.14.73h4.54c-.07-.69-.35-1.29-.72-1.66zm-2.52-4.39h4.5v1.09h-4.5V6.05z"/></svg>
+                    Behance
+                </a>
+                <a href="https://x.com/tosith" target="_blank" rel="noopener" class="contact-link">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                    X / Twitter
+                </a>
+                <a href="https://www.mobygames.com/person/346004/todor-ivanov-todorov/" target="_blank" rel="noopener" class="contact-link">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M21 4H3a2 2 0 00-2 2v12a2 2 0 002 2h18a2 2 0 002-2V6a2 2 0 00-2-2zm-1 2v.5l-8 5.3-8-5.3V6h16zM3 18V8.4l8 5.3 8-5.3V18H3z"/></svg>
+                    MobyGames
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Todor Todorov. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
